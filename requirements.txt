@@ -1,0 +1,1 @@
+# The catalog CLI uses only the Python standard library.
