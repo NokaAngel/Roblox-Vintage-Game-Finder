@@ -1,0 +1,424 @@
+{
+  "checkedAt": "2026-12-24T18:36:04Z",
+  "from": 1,
+  "to": 3000,
+  "places": [
+    {
+      "placeId": "1507",
+      "universeId": "15635",
+      "name": "room_environment",
+      "creatorName": "david.baszucki",
+      "created": "2006-03-08T18:19:12.403Z",
+      "source": "live",
+      "note": "2006 room starter"
+    },
+    {
+      "placeId": "1524",
+      "universeId": "15599",
+      "name": "Doll 7Place",
+      "creatorName": "david.baszucki",
+      "created": "2007-09-26T21:08:59.43Z",
+      "source": "live",
+      "note": "2006 doll starter"
+    },
+    {
+      "placeId": "1525",
+      "universeId": "15578",
+      "name": "Sandy Place",
+      "creatorName": "david.baszucki",
+      "created": "2006-03-10T22:07:57.76Z",
+      "source": "live",
+      "note": "2006 sandy starter"
+    },
+    {
+      "placeId": "1526",
+      "universeId": "15558",
+      "name": "Classic Place",
+      "creatorName": "david.baszucki",
+      "created": "2006-03-10T22:08:57.543Z",
+      "source": "live",
+      "note": "2006 classic starter"
+    },
+    {
+      "placeId": "1527",
+      "universeId": "15540",
+      "name": "Brickyard v3",
+      "creatorName": "[UNKNOWN]",
+      "created": "2006-03-10T22:26:21.01Z",
+      "source": "live",
+      "note": "2006 brickyard"
+    },
+    {
+      "placeId": "1544",
+      "universeId": "15523",
+      "name": "room_environment_blue",
+      "creatorName": "Matthew",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1546",
+      "universeId": "15505",
+      "name": "Doll Place",
+      "creatorName": "Spectacle",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1557",
+      "universeId": "15445",
+      "name": "Doll Place",
+      "creatorName": "roblox_user_161",
+      "created": "2006-03-12T19:08:31.653Z",
+      "source": "live",
+      "note": "2006 doll starter copy"
+    },
+    {
+      "placeId": "1564",
+      "universeId": "15384",
+      "name": "Sandy Place",
+      "creatorName": "crasher",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1566",
+      "universeId": "15367",
+      "name": "room_environment",
+      "creatorName": "joe7",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1568",
+      "universeId": "15347",
+      "name": "room_environment_blue",
+      "creatorName": "test954",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1570",
+      "universeId": "15327",
+      "name": "room_environment_blue",
+      "creatorName": "test342",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1572",
+      "universeId": "15308",
+      "name": "room_environment_blue",
+      "creatorName": "binky2128",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1574",
+      "universeId": "15290",
+      "name": "room_environment_blue",
+      "creatorName": "nathans",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1576",
+      "universeId": "15271",
+      "name": "room_environment_blue",
+      "creatorName": "amnon",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1580",
+      "universeId": "15234",
+      "name": "room_environment_blue",
+      "creatorName": "ariko",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1583",
+      "universeId": "15214",
+      "name": "room_environment_blue",
+      "creatorName": "Noah1337WasHere",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1585",
+      "universeId": "15193",
+      "name": "room_environment_blue",
+      "creatorName": "droseman",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1587",
+      "universeId": "15173",
+      "name": "Sandy Place",
+      "creatorName": "pacmonk",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1589",
+      "universeId": "15150",
+      "name": "room_environment_blue",
+      "creatorName": "Account Forgotten (aueb4e4d79b27f47168ca2ab3fab5b5b)",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1591",
+      "universeId": "15129",
+      "name": "Sandy Place",
+      "creatorName": "rostrow",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1593",
+      "universeId": "15109",
+      "name": "room_environment_blue",
+      "creatorName": "lOc_0l",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1598",
+      "universeId": "15068",
+      "name": "Sandy Place",
+      "creatorName": "morgan",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1599",
+      "universeId": "15050",
+      "name": "room_environment_blue",
+      "creatorName": "cbarchak",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1601",
+      "universeId": "15031",
+      "name": "Doll Place",
+      "creatorName": "dinorimere",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1605",
+      "universeId": "14992",
+      "name": "Classic Place",
+      "creatorName": "roblox_user_181",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox",
+      "archiveName": "Classic Place"
+    },
+    {
+      "placeId": "1607",
+      "universeId": "14971",
+      "name": "room_environment_blue",
+      "creatorName": "sfrecruiter",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1611",
+      "universeId": "14934",
+      "name": "room_environment_blue",
+      "creatorName": "roblox_user_184",
+      "created": null,
+      "source": "live",
+      "note": "Starter place name still on Roblox"
+    },
+    {
+      "placeId": "1645",
+      "universeId": "14675",
+      "name": "Bulding Room",
+      "creatorName": "david.baszucki",
+      "created": "2006-03-31T23:35:23.107Z",
+      "source": "live",
+      "note": "2006 building-room starter"
+    },
+    {
+      "placeId": "2145",
+      "universeId": "13935",
+      "name": "Classic '06 Starter Map",
+      "creatorName": "iLostMehUnderscore",
+      "created": "2006-07-23T13:57:21.063Z",
+      "source": "live",
+      "note": "Public copy of the 2006 starter map"
+    },
+    {
+      "placeId": "8879",
+      "universeId": "14340",
+      "name": "The 2006 Starter Place [Public Domain]",
+      "creatorName": "chipdip25",
+      "created": null,
+      "source": "live",
+      "note": "Public copy of the 2006 starter place"
+    },
+    {
+      "placeId": "65033",
+      "universeId": "87620",
+      "name": "Classic: Happy Home in Robloxia",
+      "creatorName": "[UNKNOWN]",
+      "created": "2007-06-07T21:29:21.857Z",
+      "source": "live",
+      "note": "Happy Home in Robloxia template",
+      "archiveName": "Happy Home in Robloxia"
+    },
+    {
+      "placeId": "65036",
+      "universeId": "87603",
+      "name": "Empty Baseplate",
+      "creatorName": "[UNKNOWN]",
+      "created": "2007-06-07T19:19:00.717Z",
+      "source": "live",
+      "note": "Empty Baseplate template",
+      "archiveName": "Empty Baseplate"
+    },
+    {
+      "placeId": "83966",
+      "universeId": null,
+      "name": "Happy Home in Robloxia",
+      "creatorName": "tjred78",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "120943",
+      "universeId": null,
+      "name": "Happy Home in Robloxia",
+      "creatorName": "sm64",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "140332",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "Pheedy",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "140336",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "Pheedy",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "1734330",
+      "universeId": null,
+      "name": "Happy home in Robloxia",
+      "creatorName": "trucksrobj97",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "2267370",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "antartikid",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "2848654",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "JJ5x5pwns",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "7883828",
+      "universeId": null,
+      "name": "empty baseplate",
+      "creatorName": "xxmaximumxx",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "8063292",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "Gdude555",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "11348873",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "Wondermage",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "14924006",
+      "universeId": null,
+      "name": "Happy Home in Robloxia",
+      "creatorName": "BOKEN",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "14924012",
+      "universeId": null,
+      "name": "Empty Baseplate",
+      "creatorName": "BOKEN",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    },
+    {
+      "placeId": "19050468",
+      "universeId": null,
+      "name": "Happy Home in Robloxia",
+      "creatorName": "TheTerminator800",
+      "created": null,
+      "source": "archive",
+      "note": "Starter place name from an archived Item.aspx page"
+    }
+  ]
+}
